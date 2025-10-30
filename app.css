@@ -1,0 +1,21 @@
+#tooltip {
+  position: absolute;
+  background-color: white;
+  padding: 10px;
+  border: 1px solid #ccc;
+  display: none;
+}
+.bar {
+  fill: #ff9900;
+}
+.bar:hover {
+  fill: white;
+}
+#title {
+  text-align: center;
+  color: white;
+  font-family: tahoma;
+}
+body {
+  background-color: black;
+}
